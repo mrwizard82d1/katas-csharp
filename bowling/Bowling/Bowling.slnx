@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Bowling/Bowling.csproj" />
+  <Project Path="ScoreBowling/ScoreBowling.csproj" />
+  <Project Path="TestScoreBowling/TestScoreBowling.csproj" />
+</Solution>
