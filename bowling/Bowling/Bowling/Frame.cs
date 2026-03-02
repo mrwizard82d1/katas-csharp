@@ -2,12 +2,11 @@
 
 public class Frame
 {
-    public void Roll(int pins)
-    {
-    }
+    public int FirstRoll = 0;
+    public int SecondRoll = 0;
 
     public int Score()
     {
-        return 0;
+        return FirstRoll + SecondRoll;
     }
 }

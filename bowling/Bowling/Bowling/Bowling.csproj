@@ -6,4 +6,8 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <PackageReference Include="Tango" Version="3.1.2" />
+    </ItemGroup>
+
 </Project>
